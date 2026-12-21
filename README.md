@@ -1,9 +1,22 @@
-# mremoteMOS
+<p align="center"><img src="docs/icon.png" width="128" alt="Icono de mremoteMOS"></p>
+
+# mremoteMOS: alternativa a mRemoteNG para macOS
+
+[![Release](https://img.shields.io/github/v/release/b0tk/mRemoteMOS?label=descargar)](https://github.com/b0tk/mRemoteMOS/releases/latest)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-2e7d8c)](https://b0tk.github.io/mRemoteMOS/)
+[![Licencia Apache 2.0](https://img.shields.io/badge/licencia-Apache%202.0-2e7d8c)](LICENSE)
 
 Gestor de conexiones remotas para macOS, nativo (Swift/SwiftUI) y compatible con los archivos `confCons.xml` de [mRemoteNG](https://mremoteng.org).
-Importa tu árbol de conexiones de Windows y sigue trabajando en el Mac con SSH, Telnet, serial, RDP, VNC, HTTP/HTTPS y más.
+Importa tu árbol de conexiones de Windows y sigue trabajando en el Mac con SSH, Telnet, consola serie, RDP, VNC, HTTP/HTTPS y más.
+Pensado para administradores de redes y sistemas: soporta equipos Cisco antiguos sin tocar su configuración.
+
+> **English:** mremoteMOS is a free, native **mRemoteNG alternative for Mac**. It opens your mRemoteNG `confCons.xml`
+> (including master-password encrypted files) and connects over SSH, Telnet, serial console, RDP, VNC and HTTP/HTTPS,
+> with tabs, split views, inherited folder settings and a Cisco legacy crypto mode.
 
 **Descarga:** [página de descarga](https://b0tk.github.io/mRemoteMOS/) · [Releases](https://github.com/b0tk/mRemoteMOS/releases/latest)
+
+![mremoteMOS](docs/og.png)
 
 ## Instalar
 1. Descarga `mremoteMOS-1.0.0-macOS.zip` desde [Releases](https://github.com/b0tk/mRemoteMOS/releases/latest) y descomprímelo.
