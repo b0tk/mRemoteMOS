@@ -1,0 +1,20 @@
+mremoteMOS
+Copyright 2026 b0tk (https://github.com/b0tk)
+Proyecto original: https://github.com/b0tk/mRemoteMOS
+
+Este producto se distribuye bajo la Apache License 2.0 (ver LICENSE).
+
+ATRIBUCIÓN OBLIGATORIA
+Según la sección 4(d) de la licencia, toda redistribución, fork u obra derivada
+(con o sin modificaciones, en código fuente o compilada) debe conservar este
+archivo NOTICE y mencionar de forma visible que está basada en mremoteMOS,
+enlazando al proyecto original: https://github.com/b0tk/mRemoteMOS
+Las versiones modificadas deben indicar claramente que fueron modificadas.
+
+RECONOCIMIENTOS
+- mRemoteNG (https://mremoteng.org), licencia GPL-2.0. mremoteMOS es una
+  reimplementación independiente para macOS, compatible con su formato de
+  archivo confCons.xml. No contiene código de mRemoteNG y no está afiliado
+  a ese proyecto ni respaldado por él.
+- SwiftTerm, de Miguel de Icaza (https://github.com/migueldeicaza/SwiftTerm),
+  licencia MIT. Se incluye en la aplicación compilada.
