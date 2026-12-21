@@ -1,0 +1,99 @@
+  :root {
+    --bg: #f5f6f7; --surface: #ffffff; --side: #eceef0; --text: #1d2226; --muted: #5d676e;
+    --line: #d9dde0; --accent: #2e7d8c; --accent-text: #ffffff; --term: #15191c; --term-text: #c9d1d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191b; --surface: #1f2224; --side: #24282b; --text: #e8ebed; --muted: #9aa4ab;
+      --line: #33383c; --accent: #62b6c5; --accent-text: #0f1a1d; --term: #0e1012; --term-text: #c9d1d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 10px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 72px 0 40px; display: grid; grid-template-columns: 1fr; gap: 28px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 72px; height: 72px; }
+  h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1; letter-spacing: -0.03em; margin: 0; font-weight: 700; }
+  .lede { font-size: clamp(19px, 2.4vw, 23px); line-height: 1.4; color: var(--muted); max-width: 34ch; margin: 0; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 12px;
+    font-weight: 600; font-size: 16px; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--surface);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+  .btn svg { width: 18px; height: 18px; }
+  .meta { font-size: 14px; color: var(--muted); }
+
+  /* Ventana de muestra (datos ficticios) */
+  .window {
+    border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface);
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); font-size: 13px; line-height: 1.3;
+  }
+  .titlebar { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .lights { display: flex; gap: 8px; }
+  .lights i { width: 12px; height: 12px; border-radius: 50%; background: var(--line); display: block; }
+  .tname { font-weight: 600; }
+  .qc { margin: 0 auto; display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 5px 12px; color: var(--muted); min-width: 0; }
+  .qc b { color: var(--accent); font-size: 11px; }
+  .body { display: grid; grid-template-columns: 220px 1fr; min-height: 320px; }
+  .side { background: var(--side); border-right: 1px solid var(--line); padding: 12px 8px; }
+  .side .h { font-size: 11px; font-weight: 600; color: var(--muted); padding: 4px 10px 8px; }
+  .row { padding: 5px 10px; border-radius: 6px; display: flex; gap: 8px; align-items: center; white-space: nowrap; overflow: hidden; }
+  .row.in { padding-left: 26px; }
+  .row.sel { background: var(--accent); color: var(--accent-text); }
+  .ico { width: 12px; height: 9px; border: 1.5px solid currentColor; border-radius: 3px; opacity: .6; flex: none; }
+  .row.sel .ico { opacity: 1; }
+  .main { display: flex; flex-direction: column; min-width: 0; }
+  .tabs { display: flex; gap: 4px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .tab { padding: 5px 12px; border-radius: 6px; display: flex; gap: 7px; align-items: center; color: var(--muted); white-space: nowrap; }
+  .tab.on { background: var(--side); color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; }
+  .dot.ring { background: none; border: 1.3px solid var(--muted); }
+  .term { flex: 1; background: var(--term); color: var(--term-text); padding: 14px 16px;
+    font: 12.5px/1.55 "SF Mono", ui-monospace, Menlo, monospace; white-space: pre; overflow: hidden; }
+  .term .p { color: #62b6c5; }
+
+  section { padding: 64px 0 24px; }
+  h2 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 40px; }
+  .grid h3 { font-size: 17px; margin: 0 0 6px; }
+  .grid p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  ol.steps { padding-left: 1.2em; margin: 0; max-width: 70ch; }
+  ol.steps li { margin: 0 0 12px; color: var(--muted); }
+  ol.steps li strong { color: var(--text); }
+  code { font: 14px "SF Mono", ui-monospace, Menlo, monospace; background: var(--side); border: 1px solid var(--line); padding: 1px 6px; border-radius: 5px; color: var(--text); }
+  footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 28px 0 56px; font-size: 14px; color: var(--muted); }
+  footer p { margin: 0 0 6px; max-width: 80ch; }
+
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .body { grid-template-columns: 1fr; }
+    .side { border-right: 0; border-bottom: 1px solid var(--line); }
+    .side .row:nth-child(n+6) { display: none; }
+    .qc { display: none; }
+  }
+
+  /* Selector de idioma */
+  .topbar { display: flex; justify-content: flex-end; padding-top: 20px; }
+  .lang { position: relative; font-size: 14px; }
+  .lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--text); }
+  .lang summary::-webkit-details-marker { display: none; }
+  .lang summary svg { width: 15px; height: 15px; color: var(--muted); }
+  .lang summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .lang ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; margin: 0; padding: 6px; list-style: none;
+    min-width: 180px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 16px 32px -16px rgba(0,0,0,.35); }
+  .lang li a { display: block; padding: 7px 10px; border-radius: 6px; color: var(--text); text-decoration: none; }
+  .lang li a:hover, .lang li a:focus-visible { background: var(--side); outline: none; }
+  .lang li a[aria-current="true"] { color: var(--accent); font-weight: 600; }
+  header { padding-top: 40px; }

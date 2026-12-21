@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mremoteMOS: alternativa ao mRemoteNG para Mac (SSH, RDP, VNC, Telnet)</title>
+<meta name="description" content="O mremoteMOS é um gerenciador de conexões remotas gratuito e nativo para macOS. Abra seu confCons.xml do mRemoteNG e conecte via SSH, Telnet, serial, RDP, VNC e HTTP.">
+<link rel="canonical" href="https://b0tk.github.io/mRemoteMOS/pt/">
+<link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/">
+<link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/">
+<link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/">
+<link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/">
+<link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/">
+<link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/">
+<link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/">
+<link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/">
+<link rel="alternate" hreflang="x-default" href="https://b0tk.github.io/mRemoteMOS/">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta name="theme-color" content="#2e7d8c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mremoteMOS">
+<meta property="og:title" content="mremoteMOS: suas conexões do mRemoteNG no Mac">
+<meta property="og:description" content="Gerenciador de conexões remotas nativo e gratuito para macOS. SSH, Telnet, serial, RDP, VNC. Abre seu confCons.xml.">
+<meta property="og:url" content="https://b0tk.github.io/mRemoteMOS/pt/">
+<meta property="og:image" content="https://b0tk.github.io/mRemoteMOS/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mremoteMOS: suas conexões do mRemoteNG no Mac">
+<meta name="twitter:description" content="Gerenciador de conexões remotas nativo e gratuito para macOS. SSH, Telnet, serial, RDP, VNC. Abre seu confCons.xml.">
+<meta name="twitter:image" content="https://b0tk.github.io/mRemoteMOS/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "mremoteMOS",
+  "description": "O mremoteMOS é um gerenciador de conexões remotas gratuito e nativo para macOS. Abra seu confCons.xml do mRemoteNG e conecte via SSH, Telnet, serial, RDP, VNC e HTTP.",
+  "inLanguage": "pt",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14+",
+  "softwareVersion": "1.0.0",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "url": "https://b0tk.github.io/mRemoteMOS/pt/",
+  "downloadUrl": "https://github.com/b0tk/mRemoteMOS/releases/latest",
+  "codeRepository": "https://github.com/b0tk/mRemoteMOS",
+  "image": "https://b0tk.github.io/mRemoteMOS/og.png",
+  "author": {
+    "@type": "Person",
+    "name": "b0tk",
+    "url": "https://github.com/b0tk"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="Idioma">
+    <details class="lang">
+      <summary><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.3 2.2 12.7 0 15M10 2.5c-2.2 2.3-2.2 12.7 0 15"/></svg><span>Português</span></summary>
+      <ul>
+        <li><a href="../" hreflang="en-US" lang="en-US">English (US)</a></li>
+        <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../pt/" hreflang="pt" lang="pt" aria-current="true">Português</a></li>
+        <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+        <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="../zh-CN/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+        <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      </ul>
+    </details>
+  </nav>
+  <header>
+    <div class="brand">
+      <img src="../icon.png" alt="" width="72" height="72">
+      <h1>mremoteMOS</h1>
+    </div>
+    <p class="lede">Suas conexões do mRemoteNG, no Mac. Importe seu confCons.xml e abra SSH, Telnet, serial, RDP e VNC em uma única janela nativa.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/b0tk/mRemoteMOS/releases/latest">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12"/></svg>
+        Baixar para macOS
+      </a>
+      <a class="btn" href="https://github.com/b0tk/mRemoteMOS">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        Ver o código no GitHub
+      </a>
+    </div>
+    <p class="meta">Versão 1.0.0 · macOS 14 ou posterior · gratuito e de código aberto (Apache 2.0)</p>
+
+    <div class="window" role="img" aria-label="Janela do mremoteMOS com uma barra lateral de conexões e uma sessão SSH aberta (dados de exemplo)">
+      <div class="titlebar">
+        <div class="lights"><i></i><i></i><i></i></div>
+        <span class="tname">mremoteMOS</span>
+        <div class="qc"><b>SSH2</b><span>Conexión rápida: usuario@host:puerto</span></div>
+      </div>
+      <div class="body">
+        <div class="side">
+          <div class="h">Conexiones</div>
+          <div class="row"><span class="ico"></span>Escritório central</div>
+          <div class="row in"><span class="ico"></span>core-sw-01</div>
+          <div class="row in sel"><span class="ico"></span>access-sw-02</div>
+          <div class="row in"><span class="ico"></span>edge-router</div>
+          <div class="row"><span class="ico"></span>Laboratório</div>
+          <div class="row in"><span class="ico"></span>console-serial</div>
+          <div class="row in"><span class="ico"></span>jump-rdp</div>
+        </div>
+        <div class="main">
+          <div class="tabs">
+            <span class="tab on"><span class="dot"></span>access-sw-02</span>
+            <span class="tab"><span class="dot ring"></span>edge-router</span>
+          </div>
+<div class="term"><span class="p">access-sw-02#</span> show interfaces status | include connected
+Gi1/0/1   uplink-core      connected   trunk   a-full a-1000
+Gi1/0/7   ap-floor-1       connected   20      a-full a-1000
+Gi1/0/12  printer-2        connected   30      a-full  a-100
+<span class="p">access-sw-02#</span> █</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section aria-labelledby="what">
+    <h2 id="what">O que ele faz</h2>
+    <div class="grid">
+      <div><h3>Abre seu confCons.xml como está</h3><p>Lê arquivos do mRemoteNG com ou sem senha mestra, incluindo a herança de pastas, e salva em um formato que a versão para Windows continua entendendo.</p></div>
+      <div><h3>Terminal integrado</h3><p>SSH, Telnet, RAW, Rlogin e portas seriais em abas ou lado a lado, com login automático e comandos de abertura.</p></div>
+      <div><h3>Equipamentos Cisco antigos</h3><p>O modo Cisco Legacy aceita a criptografia antiga de switches e roteadores sem alterar a configuração deles.</p></div>
+      <div><h3>Áreas de trabalho e web</h3><p>RDP com FreeRDP ou Windows App, VNC com o Compartilhamento de Tela e painéis HTTP/HTTPS dentro da própria janela.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">Instalação</h2>
+    <ol class="steps">
+      <li><strong>Baixe</strong> <code>mremoteMOS-1.0.0-macOS.zip</code> na <a href="https://github.com/b0tk/mRemoteMOS/releases/latest">página de releases</a> e descompacte.</li>
+      <li><strong>Arraste</strong> o mremoteMOS para a pasta Aplicativos.</li>
+      <li><strong>Na primeira vez, abra com clique direito ▸ Abrir.</strong> O app não é notarizado pela Apple, então o macOS pede essa confirmação uma única vez. Você também pode executar <code>xattr -dr com.apple.quarantine /Applications/mremoteMOS.app</code>.</li>
+      <li><strong>Importe</strong> seu confCons.xml com ⌘I e clique duas vezes em uma conexão.</li>
+    </ol>
+    <p class="meta" style="margin-top:16px">A versão 1.0.0 é compilada para Macs com Intel. Em Macs com Apple Silicon, roda via Rosetta.</p>
+    <p class="meta" style="margin-top:16px">A interface do aplicativo está atualmente em espanhol.</p>
+  </section>
+
+  <footer>
+    <p>O mremoteMOS é software livre sob a licença Apache 2.0. Forks e versões modificadas devem manter o arquivo NOTICE e citar o projeto original, <a href="https://github.com/b0tk/mRemoteMOS">github.com/b0tk/mRemoteMOS</a>.</p>
+    <p>Inspirado no mRemoteNG e compatível com seu formato de arquivo. É uma reimplementação independente, sem afiliação com esse projeto.</p>
+  </footer>
+</div>
+<script>
+  // Cierra el menú de idioma al pulsar fuera o Escape (funciona igual sin JavaScript).
+  const d = document.querySelector('.lang');
+  document.addEventListener('click', ev => { if (d.open && !d.contains(ev.target)) d.open = false; });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+</script>
+</body>
+</html>

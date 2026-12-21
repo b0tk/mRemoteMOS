@@ -1,4 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://b0tk.github.io/mRemoteMOS/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/zh-CN/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
+  <url>
+    <loc>https://b0tk.github.io/mRemoteMOS/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/"/>
+  </url>
 </urlset>

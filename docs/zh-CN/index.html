@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mremoteMOS：Mac 上的 mRemoteNG 替代品（SSH、RDP、VNC、Telnet）</title>
+<meta name="description" content="mremoteMOS 是一款免费的 macOS 原生远程连接管理器。打开你的 mRemoteNG confCons.xml，通过 SSH、Telnet、串口、RDP、VNC 和 HTTP 进行连接。">
+<link rel="canonical" href="https://b0tk.github.io/mRemoteMOS/zh-CN/">
+<link rel="alternate" hreflang="en-US" href="https://b0tk.github.io/mRemoteMOS/">
+<link rel="alternate" hreflang="es" href="https://b0tk.github.io/mRemoteMOS/es/">
+<link rel="alternate" hreflang="pt" href="https://b0tk.github.io/mRemoteMOS/pt/">
+<link rel="alternate" hreflang="fr" href="https://b0tk.github.io/mRemoteMOS/fr/">
+<link rel="alternate" hreflang="de" href="https://b0tk.github.io/mRemoteMOS/de/">
+<link rel="alternate" hreflang="ru" href="https://b0tk.github.io/mRemoteMOS/ru/">
+<link rel="alternate" hreflang="zh-CN" href="https://b0tk.github.io/mRemoteMOS/zh-CN/">
+<link rel="alternate" hreflang="ja" href="https://b0tk.github.io/mRemoteMOS/ja/">
+<link rel="alternate" hreflang="x-default" href="https://b0tk.github.io/mRemoteMOS/">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta name="theme-color" content="#2e7d8c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mremoteMOS">
+<meta property="og:title" content="mremoteMOS：在 Mac 上使用你的 mRemoteNG 连接">
+<meta property="og:description" content="免费的 macOS 原生远程连接管理器。支持 SSH、Telnet、串口、RDP、VNC，可直接打开 confCons.xml。">
+<meta property="og:url" content="https://b0tk.github.io/mRemoteMOS/zh-CN/">
+<meta property="og:image" content="https://b0tk.github.io/mRemoteMOS/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mremoteMOS：在 Mac 上使用你的 mRemoteNG 连接">
+<meta name="twitter:description" content="免费的 macOS 原生远程连接管理器。支持 SSH、Telnet、串口、RDP、VNC，可直接打开 confCons.xml。">
+<meta name="twitter:image" content="https://b0tk.github.io/mRemoteMOS/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "mremoteMOS",
+  "description": "mremoteMOS 是一款免费的 macOS 原生远程连接管理器。打开你的 mRemoteNG confCons.xml，通过 SSH、Telnet、串口、RDP、VNC 和 HTTP 进行连接。",
+  "inLanguage": "zh-CN",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14+",
+  "softwareVersion": "1.0.0",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "url": "https://b0tk.github.io/mRemoteMOS/zh-CN/",
+  "downloadUrl": "https://github.com/b0tk/mRemoteMOS/releases/latest",
+  "codeRepository": "https://github.com/b0tk/mRemoteMOS",
+  "image": "https://b0tk.github.io/mRemoteMOS/og.png",
+  "author": {
+    "@type": "Person",
+    "name": "b0tk",
+    "url": "https://github.com/b0tk"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="语言">
+    <details class="lang">
+      <summary><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.3 2.2 12.7 0 15M10 2.5c-2.2 2.3-2.2 12.7 0 15"/></svg><span>简体中文</span></summary>
+      <ul>
+        <li><a href="../" hreflang="en-US" lang="en-US">English (US)</a></li>
+        <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li>
+        <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+        <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="../zh-CN/" hreflang="zh-CN" lang="zh-CN" aria-current="true">简体中文</a></li>
+        <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      </ul>
+    </details>
+  </nav>
+  <header>
+    <div class="brand">
+      <img src="../icon.png" alt="" width="72" height="72">
+      <h1>mremoteMOS</h1>
+    </div>
+    <p class="lede">把你的 mRemoteNG 连接带到 Mac 上。导入 confCons.xml，在一个原生窗口里打开 SSH、Telnet、串口、RDP 和 VNC。</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/b0tk/mRemoteMOS/releases/latest">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12"/></svg>
+        下载 macOS 版
+      </a>
+      <a class="btn" href="https://github.com/b0tk/mRemoteMOS">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        在 GitHub 上查看代码
+      </a>
+    </div>
+    <p class="meta">版本 1.0.0 · macOS 14 或更高版本 · 免费开源（Apache 2.0）</p>
+
+    <div class="window" role="img" aria-label="mremoteMOS 窗口：左侧为连接列表，右侧为已打开的 SSH 会话（示例数据）">
+      <div class="titlebar">
+        <div class="lights"><i></i><i></i><i></i></div>
+        <span class="tname">mremoteMOS</span>
+        <div class="qc"><b>SSH2</b><span>Conexión rápida: usuario@host:puerto</span></div>
+      </div>
+      <div class="body">
+        <div class="side">
+          <div class="h">Conexiones</div>
+          <div class="row"><span class="ico"></span>总部</div>
+          <div class="row in"><span class="ico"></span>core-sw-01</div>
+          <div class="row in sel"><span class="ico"></span>access-sw-02</div>
+          <div class="row in"><span class="ico"></span>edge-router</div>
+          <div class="row"><span class="ico"></span>实验室</div>
+          <div class="row in"><span class="ico"></span>串口控制台</div>
+          <div class="row in"><span class="ico"></span>jump-rdp</div>
+        </div>
+        <div class="main">
+          <div class="tabs">
+            <span class="tab on"><span class="dot"></span>access-sw-02</span>
+            <span class="tab"><span class="dot ring"></span>edge-router</span>
+          </div>
+<div class="term"><span class="p">access-sw-02#</span> show interfaces status | include connected
+Gi1/0/1   uplink-core      connected   trunk   a-full a-1000
+Gi1/0/7   ap-floor-1       connected   20      a-full a-1000
+Gi1/0/12  printer-2        connected   30      a-full  a-100
+<span class="p">access-sw-02#</span> █</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section aria-labelledby="what">
+    <h2 id="what">功能</h2>
+    <div class="grid">
+      <div><h3>直接打开 confCons.xml</h3><p>可读取带或不带主密码的 mRemoteNG 文件（包括文件夹继承），并以 Windows 版仍能识别的格式保存。</p></div>
+      <div><h3>内置终端</h3><p>SSH、Telnet、RAW、Rlogin 和串口，可用标签页或并排显示，支持自动登录和开场命令。</p></div>
+      <div><h3>老旧 Cisco 设备</h3><p>Cisco Legacy 模式可接受交换机和路由器的旧式加密，无需修改设备配置。</p></div>
+      <div><h3>远程桌面与网页</h3><p>通过 FreeRDP 或 Windows App 使用 RDP，通过屏幕共享使用 VNC，HTTP/HTTPS 管理页面直接在窗口内打开。</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">安装</h2>
+    <ol class="steps">
+      <li>从 <a href="https://github.com/b0tk/mRemoteMOS/releases/latest">Releases 页面</a><strong>下载</strong> <code>mremoteMOS-1.0.0-macOS.zip</code> 并解压。</li>
+      <li>将 mremoteMOS <strong>拖入</strong>“应用程序”文件夹。</li>
+      <li><strong>首次打开请右键点击 ▸ 打开。</strong>该应用未经 Apple 公证，macOS 只会要求确认一次。也可以运行 <code>xattr -dr com.apple.quarantine /Applications/mremoteMOS.app</code>。</li>
+      <li>按 ⌘I <strong>导入</strong> confCons.xml，然后双击某个连接。</li>
+    </ol>
+    <p class="meta" style="margin-top:16px">1.0.0 版本为 Intel Mac 编译；在 Apple 芯片的 Mac 上通过 Rosetta 运行。</p>
+    <p class="meta" style="margin-top:16px">目前应用界面为西班牙语。</p>
+  </section>
+
+  <footer>
+    <p>mremoteMOS 是采用 Apache 2.0 许可证的自由软件。分支和修改版本必须保留 NOTICE 文件，并注明原项目：<a href="https://github.com/b0tk/mRemoteMOS">github.com/b0tk/mRemoteMOS</a>。</p>
+    <p>受 mRemoteNG 启发并兼容其文件格式。这是一个独立实现，与该项目无关联。</p>
+  </footer>
+</div>
+<script>
+  // Cierra el menú de idioma al pulsar fuera o Escape (funciona igual sin JavaScript).
+  const d = document.querySelector('.lang');
+  document.addEventListener('click', ev => { if (d.open && !d.contains(ev.target)) d.open = false; });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+</script>
+</body>
+</html>
